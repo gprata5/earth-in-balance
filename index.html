@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Earth in the Balance</title>
+<meta name="description" content="A turn-based strategy game about climate change, AI, development and geopolitics, 2025 to 2050.">
+<meta name="theme-color" content="#0b2523">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Earth in the Balance">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<noscript><div><strong>JavaScript is switched off.</strong> Earth in the Balance is an interactive game and needs JavaScript to run. Please turn JavaScript on in your browser settings, or try a different browser.</div></noscript>
+
+<header class="top">
+  <a class="brand" href="#" id="homeLink" aria-label="Earth in the Balance: back to the title screen">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><polygon points="14,10 24,26 4,26" fill="#14B8A6"/><polygon points="14,10 32,10 24,26" fill="#5EEAD4"/><polygon points="32,10 40,26 24,26" fill="#F97316"/><polygon points="32,10 50,10 40,26" fill="#2DD4BF"/><polygon points="50,10 60,26 40,26" fill="#0D9488"/><polygon points="4,26 24,26 32,58" fill="#0F766E"/><polygon points="24,26 40,26 32,58" fill="#0D9488"/><polygon points="40,26 60,26 32,58" fill="#115E59"/></svg>
+    <span><span class="t">Earth in the Balance</span><br><span class="lg"><span style="font-weight:300">Learning</span> <b style="font-weight:800">Gems</b></span></span>
+  </a>
+  <span class="when" id="when"></span>
+  <div class="acts">
+    <button class="btn sm" id="bHelp" aria-haspopup="dialog">Help</button>
+    <button class="btn sm" id="bSave" aria-haspopup="dialog" hidden>Save</button>
+    <button class="btn sm" id="bTheme" aria-label="Switch between dark and light theme">Theme</button>
+  </div>
+</header>
+<div id="gbar" class="gbar" hidden></div>
+<nav id="stepper" class="stepper" aria-label="Stages of this round" hidden></nav>
+<main id="app"></main>
+<footer>Earth in the Balance is a simulation for learning. It does not predict the future. Real figures are labelled; all other numbers are illustrative game values. No personal data is collected.</footer>
+
+<div id="tip" role="tooltip"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="live" class="sr" aria-live="polite"></div>
+
+<dialog id="dlg"><div class="dh"><h2 id="dlgT" style="margin:0"></h2><button class="btn sm" id="dlgX">Close</button></div><div class="db" id="dlgB"></div></dialog>
+
+<div id="install" role="region" aria-label="Install the game" hidden><img src="icons/icon-192.png" alt=""><span id="installText"></span><button type="button" class="btn sm pri" id="installGo" hidden>Install</button><button type="button" class="btn sm" id="installX">Close</button></div>
+
+<script src="js/map.js"></script>
+<script src="js/data.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/install.js"></script>
+</body>
+</html>
